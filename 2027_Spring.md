@@ -15,12 +15,15 @@ Instructions:
 <br>
 
 **UTD updates**
+
 * 
 * 
 * 
+
 <br>
 
 **WVU updates**
+
 * 
 *
 *
@@ -36,12 +39,15 @@ Instructions:
 <br>
 
 **UTD updates**
+
 * 
 * 
 * 
+
 <br>
 
 **WVU updates**
+
 * 
 *
 *
@@ -57,12 +63,15 @@ Instructions:
 <br>
 
 **UTD updates**
+
 * 
 * 
 * 
+
 <br>
 
 **WVU updates**
+
 * 
 *
 *
@@ -79,12 +88,15 @@ Instructions:
 <br>
 
 **UTD updates**
+
 * 
 * 
 * 
+
 <br>
 
 **WVU updates**
+
 * 
 *
 *
