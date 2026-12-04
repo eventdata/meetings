@@ -10,6 +10,7 @@ If you need access to this repo, please contact any of the PIs.
 
 ---
 
+* [Spring 2027 schedule](2027_Spring.md)
 * [Fall 2026 schedule](2026_Fall.md)
 * [Summer 2026 schedule](2026_Summer.md)
 * [Spring 2026 schedule](2026_Spring.md)
